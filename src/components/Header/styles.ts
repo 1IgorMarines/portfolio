@@ -11,8 +11,8 @@ export const Header = styled.header<HeaderProps>`
   right: 0;
   z-index: 1000;
   background: ${props => props.$isScrolled 
-    ? 'rgba(15, 15, 35, 0.95)' 
-    : 'rgba(15, 15, 35, 0.8)'};
+    ? 'rgba(8, 11, 16, 0.92)' 
+    : 'rgba(8, 11, 16, 0.6)'};
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--color-border);
   transition: all var(--transition-normal);
@@ -141,7 +141,7 @@ export const MobileNavigation = styled.nav<{ $isOpen: boolean }>`
   height: 100vh;
   width: 80%; /* mais responsivo que fixar 280px */
   max-width: 320px;
-  background: rgba(15, 15, 35, 0.98);
+  background: rgba(8, 11, 16, 0.98);
   backdrop-filter: blur(20px);
   border-left: 1px solid var(--color-border);
   flex-direction: column;

@@ -138,17 +138,13 @@ export const GithubActivity = () => {
         <S.Lead>{c.lead}</S.Lead>
         <S.ChartCard href={profile} target="_blank" rel="noopener noreferrer">
           <img
-            src={`https://ghchart.rshah.org/34d399/${GITHUB_USER}`}
+            src={`https://ghchart.rshah.org/0f5132/${GITHUB_USER}`}
+            style={{ filter: 'invert(1) hue-rotate(180deg)' }}
             alt={c.title}
             loading="lazy"
           />
         </S.ChartCard>
         <S.StatsRow>
-          <img
-            src={`https://github-readme-stats.vercel.app/api?username=${GITHUB_USER}&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=38bdf8&text_color=c9d1d9&locale=${language === 'pt' ? 'pt-br' : 'en'}`}
-            alt="GitHub stats"
-            loading="lazy"
-          />
           <img
             src={`https://streak-stats.demolab.com?user=${GITHUB_USER}&hide_border=true&background=0d1117&ring=34d399&fire=38bdf8&currStreakLabel=34d399&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=30363d&locale=${language === 'pt' ? 'pt_BR' : 'en'}`}
             alt="GitHub streak"

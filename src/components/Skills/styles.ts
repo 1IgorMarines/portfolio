@@ -26,7 +26,11 @@ export const SectionTitle = styled.h2`
 
 export const SkillsGrid = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
   gap: var(--spacing-xl);
   margin-bottom: var(--spacing-2xl);
 `;
@@ -67,17 +71,18 @@ export const SkillsList = styled.div`
 `;
 
 export const SkillTag = styled.span`
-  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
-  color: var(--color-text-primary);
+  background: rgba(52, 211, 153, 0.08);
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  color: var(--color-text-secondary);
   padding: var(--spacing-xs) var(--spacing-md);
-  border-radius: var(--radius-md);
+  border-radius: 999px;
   font-size: 0.875rem;
   font-weight: 500;
   transition: all var(--transition-normal);
 
   &:hover {
-    transform: scale(1.05);
-    box-shadow: var(--shadow-md);
+    border-color: var(--color-primary);
+    color: var(--color-text-primary);
   }
 `;
 

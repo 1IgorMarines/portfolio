@@ -138,10 +138,8 @@ export const ChartCard = styled.a`
 `;
 
 export const StatsRow = styled.div`
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--spacing-lg);
-  margin-top: var(--spacing-lg);
+  max-width: 620px;
+  margin: var(--spacing-lg) auto 0;
 
   img {
     width: 100%;

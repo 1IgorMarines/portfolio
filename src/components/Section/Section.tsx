@@ -104,10 +104,6 @@ const Content = () => {
               <S.ImageContainer>
                 <S.ImageGlow />
                 <S.ProfileImage src={sukuna} alt="Igor Marines" />
-                <S.FloatingElement $position="top-left">💻</S.FloatingElement>
-                <S.FloatingElement $position="top-right">🚀</S.FloatingElement>
-                <S.FloatingElement $position="bottom-left">⚡</S.FloatingElement>
-                <S.FloatingElement $position="bottom-right">✨</S.FloatingElement>
               </S.ImageContainer>
             </S.ImageContent>
           )}
