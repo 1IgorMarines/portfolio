@@ -81,8 +81,8 @@ Enviado através do portfólio`;
     {
       icon: '🐙',
       label: 'GitHub',
-      value: 'github.com/IgorMarines',
-      href: 'https://github.com/IgorMarines'
+      value: 'github.com/1IgorMarines',
+      href: 'https://github.com/1IgorMarines'
     }
   ];
 

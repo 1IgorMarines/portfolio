@@ -31,7 +31,7 @@ const Footer = () => {
             <S.SocialLinks>
               <S.SocialLinkTitle>{t('footer.social')}</S.SocialLinkTitle>
               <S.SocialLinkGroup>
-                <S.SocialLink href="https://github.com/IgorMarines" target="_blank" rel="noopener noreferrer">
+                <S.SocialLink href="https://github.com/1IgorMarines" target="_blank" rel="noopener noreferrer">
                   <S.SocialIcon>🐙</S.SocialIcon>
                   GitHub
                 </S.SocialLink>

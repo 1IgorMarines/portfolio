@@ -22,26 +22,26 @@ const translations = {
     'hero.greeting': '👋 Olá, eu sou',
     'hero.name': 'Igor Marines',
     'hero.role': 'Desenvolvedor Full Stack',
-    'hero.subtitle': 'JavaScript | ReactJS | Vue.js | PHP | Laravel | MySQL',
+    'hero.subtitle': 'PHP | Laravel | Node.js | Next.js | React | TypeScript',
     'hero.location': 'São Paulo, São Paulo, Brasil',
-    'hero.description': 'Desenvolvedor apaixonado por tecnologia com 23 anos, residente em São Paulo. Especializado em React, Vue.js, Laravel e tecnologias modernas. Cursando Análise e Desenvolvimento de Sistemas na UNIFATECIE.',
-    'hero.summary': 'Minha paixão pela programação é impulsionada pela capacidade de resolver problemas e criar experiências inovadoras. Tenho experiência em tecnologias de front-end como HTML, CSS, JavaScript, React, Vue.js, TypeScript, MUI e Styled-Components. No back-end, trabalho com PHP, Laravel e Python.',
+    'hero.description': 'Desenvolvedor Full Stack em São Paulo. Cuido do ciclo inteiro das aplicações: frontend, backend, banco de dados, infraestrutura, deploy e estabilidade em produção.',
+    'hero.summary': 'Hoje crio e mantenho produtos SaaS com inteligência artificial, pagamentos via PIX e integrações com WhatsApp, usando Laravel, Node.js, Next.js, React e TypeScript, com deploy em VPS, Docker e Google Cloud.',
     'hero.button.contact': '💬 Vamos Conversar',
     'hero.button.cv': '📄 Download CV',
     'hero.scroll': 'Role para baixo',
     
     // About
     'about.title': 'Sobre Mim',
-    'about.subtitle': 'Desenvolvedor Apaixonado por Tecnologia',
-    'about.description': 'Sou um desenvolvedor Full Stack com mais de 3 anos de experiência, especializado em criar soluções digitais inovadoras e eficientes. Minha paixão pela programação me impulsiona a estar sempre aprendendo e aplicando as melhores práticas do mercado.',
+    'about.subtitle': 'Do código ao deploy, com estabilidade em produção',
+    'about.description': 'Sou desenvolvedor Full Stack com mais de 4 anos de experiência. Trabalho com arquiteturas escaláveis, integrações de pagamento e boas práticas como Clean Code, SOLID e DRY, e sou responsável por todo o ciclo de vida das aplicações, incluindo produtos SaaS próprios com IA.',
     'about.technologies': 'Tecnologias',
     'about.highlights': [
-      'Desenvolvedor Full Stack com foco em React e Node.js',
-      'Experiência em desenvolvimento de APIs RESTful e sistemas robustos',
-      'Conhecimento sólido em bancos de dados SQL e NoSQL',
-      'Implementação de soluções escaláveis e otimizadas',
-      'Integração com sistemas de pagamento e APIs externas',
-      'Metodologias ágeis e trabalho em equipe'
+      'Migração de monólito PHP para microsserviços em Next.js/TypeScript, sem tirar o legado do ar',
+      'Pipeline de ETL da base completa da Receita Federal (72M+ empresas, 13 GB em streaming)',
+      'CI/CD no Google Cloud Run com promoção de tráfego só após testes: zero downtime',
+      'Múltiplos gateways de pagamento PIX em produção, com webhooks e filas',
+      'Integração de LLMs (Google Gemini, Anthropic Claude) em produtos reais',
+      'SEO técnico com sitemaps de dezenas de milhões de URLs'
     ],
     
     // Stats
@@ -55,9 +55,9 @@ const translations = {
     'skills.backend': 'Backend',
     'skills.tools': 'Ferramentas',
     'skills.soft': 'Soft Skills',
-    'skills.frontend.list': ["React", "TypeScript", "JavaScript", "HTML5", "CSS3", "Styled Components", "Material-UI", "Design Responsivo", "Git"],
-    'skills.backend.list': ["Node.js", "Express", "APIs RESTful", "GraphQL", "MongoDB", "PostgreSQL", "MySQL", "Autenticação", "JWT"],
-    'skills.tools.list': ["VS Code", "Git", "GitHub", "npm", "Webpack", "Vite", "Docker", "Postman", "Figma"],
+    'skills.frontend.list': ["React", "Next.js", "Vue.js", "Inertia.js", "TypeScript", "JavaScript", "Tailwind CSS", "shadcn/ui", "HTML5", "CSS3"],
+    'skills.backend.list': ["PHP", "Laravel", "Node.js", "Express", "Fastify", "NestJS", "Python", "APIs REST", "Filas e agendadores", "MySQL", "PostgreSQL", "Redis", "Supabase"],
+    'skills.tools.list': ["Docker", "Linux/VPS", "Nginx", "Caddy", "PM2", "Cloudflare", "Google Cloud (Cloud Run)", "GitHub Actions", "Pest/PHPUnit", "Google Gemini", "Anthropic Claude"],
     'skills.soft.list': ["Resolução de Problemas", "Trabalho em Equipe", "Comunicação", "Aprendizado Contínuo", "Criatividade", "Pensamento Analítico"],
     
     // Experience
@@ -66,6 +66,19 @@ const translations = {
     'experience.months': 'meses',
     'experience.year': 'ano',
     'experience.years': 'anos',
+    'experience.fraude.company': 'Plataforma de prevenção a fraudes',
+    'experience.fraude.title': 'Desenvolvedor Full Stack',
+    'experience.fraude.period': 'julho de 2025 - atual',
+    'experience.fraude.location': 'São Paulo, Brasil · Remoto',
+    'experience.fraude.description': 'Responsável por todo o ecossistema de uma plataforma de consulta de dados públicos (CPF, CNPJ, veículos) com dezenas de milhões de registros: frontend, backend, banco de dados e infraestrutura.',
+    'experience.fraude.highlights': [
+      'Migração incremental de monólito PHP para microsserviços, começando pela consulta de CNPJ em Next.js/TypeScript',
+      'Unificação de 10 módulos de consulta em uma única aplicação Next.js 16 + React 19, com Docker e PM2',
+      'API de consulta de CNPJ em Node.js (Fastify) com rate limiting',
+      'ETL da base completa da Receita Federal (72M+ empresas), com streaming de 13 GB sem sobrecarregar o disco',
+      'Deploy no Google Cloud Run com CI/CD que testa cada revisão e só promove tráfego se aprovada: zero downtime',
+      'Múltiplos gateways de pagamento PIX em produção, conversões no GA4/Google Ads pelo servidor e conformidade com a LGPD'
+    ],
     'experience.modifique.title': 'Desenvolvedor Full Stack',
     'experience.modifique.period': 'março de 2025 - junho de 2025',
     'experience.modifique.duration': '4 meses',
@@ -118,34 +131,34 @@ const translations = {
     'projects.viewCode': 'Código',
     'projects.data': [
       {
-        title: "Task Manager",
-        description: "Sistema completo de gerenciamento de tarefas com interface moderna e responsiva. Inclui funcionalidades de CRUD, filtros avançados e dashboard interativo.",
-        technologies: ["React", "TypeScript", "Styled Components", "Local Storage"]
+        title: "Igreja na Mão",
+        description: "SaaS de gestão para igrejas: membros, dízimos e ofertas via PIX, tesouraria, relatórios e escalas de ministérios.",
+        technologies: ["Node.js", "EJS", "SQLite", "Caddy", "VPS"]
       },
       {
-        title: "Sistema de Advocacia",
-        description: "Plataforma profissional para escritórios de advocacia com gestão de clientes, casos jurídicos e documentos. Interface intuitiva e segura.",
-        technologies: ["React", "Node.js", "MySQL", "JWT", "Material-UI"]
+        title: "Lattes ID.IA",
+        description: "SaaS de análise de planilhas e documentos (XLSX, PDF, DOCX) com IA, gráficos em ECharts, fila em systemd e deploy por releases com rollback.",
+        technologies: ["Laravel", "Inertia", "React", "TypeScript", "Google Gemini"]
       },
       {
-        title: "Plataforma de Estudos",
-        description: "Sistema educacional completo com cursos, aulas interativas e acompanhamento de progresso. Desenvolvido com foco na experiência do usuário.",
-        technologies: ["React", "TypeScript", "Firebase", "Styled Components"]
+        title: "Sócio CNPJ",
+        description: "Portal de dados públicos de empresas e sócios, com SEO técnico e sitemaps de ~38 milhões de URLs.",
+        technologies: ["PHP", "MySQL", "Nginx", "SEO técnico"]
       },
       {
-        title: "Filme Aleatório",
-        description: "Aplicação que sugere filmes aleatórios baseados nas preferências do usuário. Integração com APIs externas e design responsivo.",
-        technologies: ["React", "API REST", "CSS3", "JavaScript"]
+        title: "querfalarcomigo",
+        description: "API de WhatsApp multi-instância com painel administrativo, chaves de API por instância, cobrança de clientes e agendamento de mensagens.",
+        technologies: ["Node.js", "Express", "systemd", "Caddy"]
       },
       {
-        title: "Informações Meteorológicas",
-        description: "App de clima em tempo real com previsões detalhadas, mapas interativos e notificações personalizadas. Interface elegante e intuitiva.",
-        technologies: ["React", "Weather API", "Geolocation", "Chart.js"]
+        title: "Aldeia Zen",
+        description: "Sistema de agendamento com avisos por WhatsApp, transferência entre unidades, homologação e produção, deploy via GitHub Actions e testes com Pest.",
+        technologies: ["Laravel", "React", "TypeScript", "Pest", "GitHub Actions"]
       },
       {
-        title: "Landing Page - Cabelos",
-        description: "Landing page moderna para salão de beleza especializado em cuidados capilares. Design atrativo com animações e otimizada para conversões.",
-        technologies: ["HTML5", "CSS3", "JavaScript", "GSAP"]
+        title: "Clima360",
+        description: "App de clima em tempo real com previsões e interface responsiva.",
+        technologies: ["Vue.js", "API REST", "CSS3"]
       }
     ],
     
@@ -198,26 +211,26 @@ const translations = {
     'hero.greeting': '👋 Hi, I am',
     'hero.name': 'Igor Marines',
     'hero.role': 'Full Stack Developer',
-    'hero.subtitle': 'JavaScript | ReactJS | Vue.js | PHP | Laravel | MySQL',
+    'hero.subtitle': 'PHP | Laravel | Node.js | Next.js | React | TypeScript',
     'hero.location': 'São Paulo, São Paulo, Brazil',
-    'hero.description': 'Technology-passionate developer, 23 years old, based in São Paulo. Specialized in React, Vue.js, Laravel and modern technologies. Currently studying Systems Analysis and Development at UNIFATECIE.',
-    'hero.summary': 'My passion for programming is driven by the ability to solve problems and create innovative experiences. I have experience in front-end technologies like HTML, CSS, JavaScript, React, Vue.js, TypeScript, MUI and Styled-Components. On the back-end, I work with PHP, Laravel and Python.',
+    'hero.description': 'Full Stack Developer based in São Paulo. I own the whole application lifecycle: frontend, backend, database, infrastructure, deployment and production stability.',
+    'hero.summary': 'Today I build and run SaaS products with artificial intelligence, PIX payments and WhatsApp integrations, using Laravel, Node.js, Next.js, React and TypeScript, deployed on VPS, Docker and Google Cloud.',
     'hero.button.contact': '💬 Let\'s Talk',
     'hero.button.cv': '📄 Download CV',
     'hero.scroll': 'Scroll down',
     
     // About
     'about.title': 'About Me',
-    'about.subtitle': 'Technology Passionate Developer',
-    'about.description': 'I am a Full Stack developer with over 3 years of experience, specialized in creating innovative and efficient digital solutions. My passion for programming drives me to always be learning and applying the best market practices.',
+    'about.subtitle': 'From code to deployment, with production stability',
+    'about.description': 'I am a Full Stack developer with over 4 years of experience. I work with scalable architectures, payment integrations and best practices such as Clean Code, SOLID and DRY, and I own the full lifecycle of applications, including my own AI-powered SaaS products.',
     'about.technologies': 'Technologies',
     'about.highlights': [
-      'Full Stack Developer focused on React and Node.js',
-      'Experience in RESTful API development and robust systems',
-      'Solid knowledge in SQL and NoSQL databases',
-      'Implementation of scalable and optimized solutions',
-      'Integration with payment systems and external APIs',
-      'Agile methodologies and team collaboration'
+      'Migrated a PHP monolith to Next.js/TypeScript microservices while keeping the legacy system live',
+      'ETL pipeline for the full Brazilian company registry (72M+ companies, 13 GB streamed)',
+      'CI/CD on Google Cloud Run that only promotes traffic after tests pass: zero downtime',
+      'Multiple PIX payment gateways in production, with webhooks and queues',
+      'LLM integration (Google Gemini, Anthropic Claude) in real products',
+      'Technical SEO with sitemaps of tens of millions of URLs'
     ],
     
     // Stats
@@ -231,9 +244,9 @@ const translations = {
     'skills.backend': 'Backend',
     'skills.tools': 'Tools',
     'skills.soft': 'Soft Skills',
-    'skills.frontend.list': ["React", "TypeScript", "JavaScript", "HTML5", "CSS3", "Styled Components", "Material-UI", "Responsive Design", "Git"],
-    'skills.backend.list': ["Node.js", "Express", "RESTful APIs", "GraphQL", "MongoDB", "PostgreSQL", "MySQL", "Authentication", "JWT"],
-    'skills.tools.list': ["VS Code", "Git", "GitHub", "npm", "Webpack", "Vite", "Docker", "Postman", "Figma"],
+    'skills.frontend.list': ["React", "Next.js", "Vue.js", "Inertia.js", "TypeScript", "JavaScript", "Tailwind CSS", "shadcn/ui", "HTML5", "CSS3"],
+    'skills.backend.list': ["PHP", "Laravel", "Node.js", "Express", "Fastify", "NestJS", "Python", "REST APIs", "Queues and schedulers", "MySQL", "PostgreSQL", "Redis", "Supabase"],
+    'skills.tools.list': ["Docker", "Linux/VPS", "Nginx", "Caddy", "PM2", "Cloudflare", "Google Cloud (Cloud Run)", "GitHub Actions", "Pest/PHPUnit", "Google Gemini", "Anthropic Claude"],
     'skills.soft.list': ["Problem Solving", "Teamwork", "Communication", "Continuous Learning", "Creativity", "Analytical Thinking"],
     
     // Experience
@@ -242,6 +255,19 @@ const translations = {
     'experience.months': 'months',
     'experience.year': 'year',
     'experience.years': 'years',
+    'experience.fraude.company': 'Fraud prevention platform',
+    'experience.fraude.title': 'Full Stack Developer',
+    'experience.fraude.period': 'July 2025 - present',
+    'experience.fraude.location': 'São Paulo, Brazil · Remote',
+    'experience.fraude.description': 'Responsible for the whole ecosystem of a public data lookup platform (CPF, CNPJ, vehicles) with tens of millions of records: frontend, backend, database and infrastructure.',
+    'experience.fraude.highlights': [
+      'Incremental migration from a PHP monolith to microservices, starting with the CNPJ lookup in Next.js/TypeScript',
+      'Unified 10 lookup modules into a single Next.js 16 + React 19 application, running on Docker and PM2',
+      'CNPJ lookup API in Node.js (Fastify) with rate limiting',
+      'ETL for the full Brazilian company registry (72M+ companies), streaming 13 GB without overloading the disk',
+      'Deployment on Google Cloud Run with CI/CD that tests every revision and only promotes approved ones: zero downtime',
+      'Multiple PIX payment gateways in production, server-side GA4/Google Ads conversions and LGPD compliance'
+    ],
     'experience.modifique.title': 'Full Stack Developer',
     'experience.modifique.period': 'March 2025 - June 2025',
     'experience.modifique.duration': '4 months',
@@ -294,34 +320,34 @@ const translations = {
     'projects.viewCode': 'Code',
     'projects.data': [
       {
-        title: "Task Manager",
-        description: "Complete task management system with modern and responsive interface. Includes CRUD functionality, advanced filters and interactive dashboard.",
-        technologies: ["React", "TypeScript", "Styled Components", "Local Storage"]
+        title: "Igreja na Mão",
+        description: "Church management SaaS: members, PIX tithes and offerings, treasury, reports and ministry schedules.",
+        technologies: ["Node.js", "EJS", "SQLite", "Caddy", "VPS"]
       },
       {
-        title: "Law System",
-        description: "Professional platform for law firms with client management, legal cases and documents. Intuitive and secure interface.",
-        technologies: ["React", "Node.js", "MySQL", "JWT", "Material-UI"]
+        title: "Lattes ID.IA",
+        description: "AI SaaS for analyzing spreadsheets and documents (XLSX, PDF, DOCX), with ECharts charts, systemd queues and release-based deploys with rollback.",
+        technologies: ["Laravel", "Inertia", "React", "TypeScript", "Google Gemini"]
       },
       {
-        title: "Study Platform",
-        description: "Complete educational system with courses, interactive classes and progress tracking. Developed with focus on user experience.",
-        technologies: ["React", "TypeScript", "Firebase", "Styled Components"]
+        title: "Sócio CNPJ",
+        description: "Public data portal for Brazilian companies and partners, with technical SEO and sitemaps of ~38 million URLs.",
+        technologies: ["PHP", "MySQL", "Nginx", "Technical SEO"]
       },
       {
-        title: "Random Movie",
-        description: "Application that suggests random movies based on user preferences. Integration with external APIs and responsive design.",
-        technologies: ["React", "REST API", "CSS3", "JavaScript"]
+        title: "querfalarcomigo",
+        description: "Multi-instance WhatsApp API with admin panel, per-instance API keys, customer billing and message scheduling.",
+        technologies: ["Node.js", "Express", "systemd", "Caddy"]
       },
       {
-        title: "Weather Information",
-        description: "Real-time weather app with detailed forecasts, interactive maps and personalized notifications. Elegant and intuitive interface.",
-        technologies: ["React", "Weather API", "Geolocation", "Chart.js"]
+        title: "Aldeia Zen",
+        description: "Booking system with WhatsApp notifications, transfers between units, staging and production, GitHub Actions deploys and Pest tests.",
+        technologies: ["Laravel", "React", "TypeScript", "Pest", "GitHub Actions"]
       },
       {
-        title: "Landing Page - Hair",
-        description: "Modern landing page for beauty salon specialized in hair care. Attractive design with animations and optimized for conversions.",
-        technologies: ["HTML5", "CSS3", "JavaScript", "GSAP"]
+        title: "Clima360",
+        description: "Real-time weather app with forecasts and a responsive interface.",
+        technologies: ["Vue.js", "REST API", "CSS3"]
       }
     ],
     

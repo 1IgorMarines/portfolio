@@ -82,7 +82,7 @@ const Content = () => {
             </S.ButtonContainer>
 
             <S.SocialLinks className="animate__animated animate__fadeInUp animate__delay-6s">
-              <S.SocialLink href="https://github.com/IgorMarines" target="_blank">
+              <S.SocialLink href="https://github.com/1IgorMarines" target="_blank">
                 <S.SocialIcon>🐙</S.SocialIcon>
               </S.SocialLink>
               <S.SocialLink href="https://linkedin.com/in/igormarines" target="_blank">
