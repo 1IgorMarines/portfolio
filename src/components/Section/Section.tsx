@@ -3,12 +3,14 @@ import 'animate.css';
 import * as S from './styles';
 import sukuna from '../../assets/images/professional_selfie.png';
 import { useMobile } from '../../hooks/useMediaQuery';
+import { useLanguage } from '../../contexts/LanguageContext';
 import curriculo from '../../assets/downloads/Curriculo.pdf';
 
 const Content = () => {
   const isMobile = useMobile();
+  const { t } = useLanguage();
   const [typedText, setTypedText] = useState('');
-  const fullText = 'Desenvolvedor Full Stack';
+  const fullText = t('hero.role') as string;
 
   useEffect(() => {
     let index = 0;
@@ -22,7 +24,7 @@ const Content = () => {
     }, 100);
 
     return () => clearInterval(timer);
-  }, []);
+  }, [fullText]);
 
   return (
     <S.HeroSection id="home">
@@ -30,7 +32,7 @@ const Content = () => {
         <S.Content>
           <S.TextContent>
             <S.Greeting className="animate__animated animate__fadeInDown">
-              👋 Olá, eu sou
+              {t('hero.greeting')}
             </S.Greeting>
             
             <S.Name className="animate__animated animate__fadeInLeft animate__delay-1s">
@@ -43,22 +45,21 @@ const Content = () => {
             </S.Role>
             
             <S.Description className="animate__animated animate__fadeInUp animate__delay-3s">
-              Transformo ideias em experiências digitais incríveis. 
-              Especializado em React, TypeScript e desenvolvimento moderno.
+              {t('hero.description')}
             </S.Description>
 
             <S.Stats className="animate__animated animate__fadeInUp animate__delay-4s">
               <S.Stat>
-                <S.StatNumber>3+</S.StatNumber>
-                <S.StatLabel>Anos de Experiência</S.StatLabel>
+                <S.StatNumber>4+</S.StatNumber>
+                <S.StatLabel>{t('stats.experience')}</S.StatLabel>
               </S.Stat>
               <S.Stat>
-                <S.StatNumber>50+</S.StatNumber>
-                <S.StatLabel>Projetos Concluídos</S.StatLabel>
+                <S.StatNumber>5+</S.StatNumber>
+                <S.StatLabel>{t('stats.projects')}</S.StatLabel>
               </S.Stat>
               <S.Stat>
                 <S.StatNumber>100%</S.StatNumber>
-                <S.StatLabel>Dedicação</S.StatLabel>
+                <S.StatLabel>{t('stats.dedication')}</S.StatLabel>
               </S.Stat>
             </S.Stats>
 
@@ -68,16 +69,14 @@ const Content = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <S.ButtonIcon>💬</S.ButtonIcon>
-                Vamos Conversar
+                {t('hero.button.contact')}
               </S.PrimaryButton>
               
               <S.SecondaryButton
                 href={curriculo}
                 download="Curriculo_Igor_Marines.pdf"
               >
-                <S.ButtonIcon>📄</S.ButtonIcon>
-                Download CV
+                {t('hero.button.cv')}
               </S.SecondaryButton>
             </S.ButtonContainer>
 
@@ -88,7 +87,7 @@ const Content = () => {
               <S.SocialLink href="https://linkedin.com/in/igormarines" target="_blank">
                 <S.SocialIcon>💼</S.SocialIcon>
               </S.SocialLink>
-              <S.SocialLink href="mailto:igor@example.com">
+              <S.SocialLink href="mailto:igor.marines25@gmail.com">
                 <S.SocialIcon>✉️</S.SocialIcon>
               </S.SocialLink>
             </S.SocialLinks>
@@ -109,7 +108,7 @@ const Content = () => {
         </S.Content>
 
         <S.ScrollIndicator>
-          <S.ScrollText>Role para baixo</S.ScrollText>
+          <S.ScrollText>{t('hero.scroll')}</S.ScrollText>
           <S.ScrollArrow>↓</S.ScrollArrow>
         </S.ScrollIndicator>
       </S.Container>

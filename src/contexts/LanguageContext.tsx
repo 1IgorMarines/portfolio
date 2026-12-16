@@ -46,7 +46,7 @@ const translations = {
     
     // Stats
     'stats.experience': 'Anos de Experiência',
-    'stats.projects': 'Projetos Concluídos',
+    'stats.projects': 'Produtos no ar',
     'stats.dedication': 'Dedicação',
     
     // Skills
@@ -235,7 +235,7 @@ const translations = {
     
     // Stats
     'stats.experience': 'Years of Experience',
-    'stats.projects': 'Completed Projects',
+    'stats.projects': 'Live Products',
     'stats.dedication': 'Dedication',
     
     // Skills
