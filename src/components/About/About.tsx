@@ -7,15 +7,15 @@ const About = () => {
 
   const stats = [
     {
-      number: "3+",
+      number: "4+",
       label: t('stats.experience')
     },
     {
-      number: "20+", 
+      number: "5+", 
       label: t('stats.projects')
     },
     {
-      number: "10+",
+      number: "30+",
       label: t('about.technologies')
     },
     {

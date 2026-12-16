@@ -39,7 +39,7 @@ const Footer = () => {
                   <S.SocialIcon>💼</S.SocialIcon>
                   LinkedIn
                 </S.SocialLink>
-                <S.SocialLink href="mailto:igor@example.com">
+                <S.SocialLink href="mailto:igor.marines25@gmail.com">
                   <S.SocialIcon>✉️</S.SocialIcon>
                   Email
                 </S.SocialLink>
