@@ -11,10 +11,10 @@ const float = keyframes`
 
 const glow = keyframes`
   0%, 100% {
-    box-shadow: 0 0 20px rgba(14, 165, 233, 0.3);
+    box-shadow: 0 0 20px rgba(52, 211, 153, 0.3);
   }
   50% {
-    box-shadow: 0 0 40px rgba(14, 165, 233, 0.6), 0 0 60px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 0 40px rgba(52, 211, 153, 0.6), 0 0 60px rgba(56, 189, 248, 0.3);
   }
 `;
 
@@ -180,7 +180,7 @@ export const PrimaryButton = styled.a`
   gap: var(--spacing-sm);
   padding: var(--spacing-md) var(--spacing-xl);
   background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
-  color: var(--color-text-primary);
+  color: #06120d;
   text-decoration: none;
   border-radius: var(--radius-lg);
   font-weight: 600;
@@ -203,7 +203,7 @@ export const PrimaryButton = styled.a`
 
   &:hover {
     transform: translateY(-3px);
-    box-shadow: var(--shadow-lg), 0 0 30px rgba(14, 165, 233, 0.4);
+    box-shadow: var(--shadow-lg), 0 0 30px rgba(52, 211, 153, 0.4);
     
     &::before {
       left: 100%;
@@ -227,7 +227,7 @@ export const SecondaryButton = styled.a`
 
   &:hover {
     background: var(--color-primary);
-    color: var(--color-text-primary);
+    color: #06120d;
     transform: translateY(-3px);
     box-shadow: var(--shadow-md);
   }
@@ -270,7 +270,13 @@ export const SocialLink = styled.a`
 `;
 
 export const SocialIcon = styled.span`
-  font-size: 1.5rem;
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 22px;
+    height: 22px;
+  }
 `;
 
 export const ImageContent = styled.div`
@@ -293,7 +299,7 @@ export const ImageGlow = styled.div`
   transform: translate(-50%, -50%);
   width: 120%;
   height: 120%;
-  background: radial-gradient(circle, rgba(14, 165, 233, 0.2) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.2) 0%, transparent 70%);
   border-radius: 50%;
   animation: ${glow} 3s ease-in-out infinite;
   z-index: -1;
@@ -311,7 +317,7 @@ export const ProfileImage = styled.img`
 
   &:hover {
     transform: scale(1.05);
-    box-shadow: var(--shadow-lg), 0 0 40px rgba(14, 165, 233, 0.3);
+    box-shadow: var(--shadow-lg), 0 0 40px rgba(52, 211, 153, 0.3);
   }
 `;
 
@@ -434,4 +440,36 @@ export const Button = styled.a<ButtonProps>`
     background-color: ${(props) => (props.$outlined ? '#555' : '#777')};
     color: #fff;
   }
+`;
+
+const pulse = keyframes`
+  0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.6); }
+  70% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+`;
+
+export const Badge = styled.span`
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  background: rgba(52, 211, 153, 0.08);
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+
+  @media (max-width: 768px) {
+    align-self: center;
+  }
+`;
+
+export const BadgeDot = styled.span`
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  animation: ${pulse} 2s infinite;
 `;

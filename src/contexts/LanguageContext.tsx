@@ -29,6 +29,7 @@ const translations = {
     'hero.button.contact': '💬 Vamos Conversar',
     'hero.button.cv': '📄 Download CV',
     'hero.scroll': 'Role para baixo',
+    'hero.available': 'Disponível para novos projetos',
     
     // About
     'about.title': 'Sobre Mim',
@@ -218,6 +219,7 @@ const translations = {
     'hero.button.contact': '💬 Let\'s Talk',
     'hero.button.cv': '📄 Download CV',
     'hero.scroll': 'Scroll down',
+    'hero.available': 'Available for new projects',
     
     // About
     'about.title': 'About Me',

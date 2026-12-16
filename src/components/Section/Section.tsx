@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import 'animate.css';
 import * as S from './styles';
-import sukuna from '../../assets/images/professional_selfie.png';
+import sukuna from '../../assets/images/igor-github.png';
 import { useMobile } from '../../hooks/useMediaQuery';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { IconGithub, IconLinkedin, IconMail } from '../Extras/icons';
 import curriculo from '../../assets/downloads/Curriculo.pdf';
 
 const Content = () => {
@@ -31,6 +32,11 @@ const Content = () => {
       <S.Container>
         <S.Content>
           <S.TextContent>
+            <S.Badge className="animate__animated animate__fadeInDown">
+              <S.BadgeDot />
+              {t('hero.available')}
+            </S.Badge>
+
             <S.Greeting className="animate__animated animate__fadeInDown">
               {t('hero.greeting')}
             </S.Greeting>
@@ -81,14 +87,14 @@ const Content = () => {
             </S.ButtonContainer>
 
             <S.SocialLinks className="animate__animated animate__fadeInUp animate__delay-6s">
-              <S.SocialLink href="https://github.com/1IgorMarines" target="_blank">
-                <S.SocialIcon>🐙</S.SocialIcon>
+              <S.SocialLink href="https://github.com/1IgorMarines" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <S.SocialIcon><IconGithub /></S.SocialIcon>
               </S.SocialLink>
-              <S.SocialLink href="https://linkedin.com/in/igormarines" target="_blank">
-                <S.SocialIcon>💼</S.SocialIcon>
+              <S.SocialLink href="https://linkedin.com/in/igormarines" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <S.SocialIcon><IconLinkedin /></S.SocialIcon>
               </S.SocialLink>
-              <S.SocialLink href="mailto:igor.marines25@gmail.com">
-                <S.SocialIcon>✉️</S.SocialIcon>
+              <S.SocialLink href="mailto:igor.marines25@gmail.com" aria-label="E-mail">
+                <S.SocialIcon><IconMail /></S.SocialIcon>
               </S.SocialLink>
             </S.SocialLinks>
           </S.TextContent>

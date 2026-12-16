@@ -60,7 +60,7 @@ export const ProjectImage = styled.div<{ $bgImage: string }>`
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(139, 92, 246, 0.1));
+    background: linear-gradient(135deg, rgba(52, 211, 153, 0.1), rgba(56, 189, 248, 0.1));
     opacity: 0;
     transition: opacity var(--transition-normal);
   }
@@ -95,13 +95,13 @@ export const TechStack = styled.div`
 `;
 
 export const TechTag = styled.span`
-  background: rgba(14, 165, 233, 0.1);
+  background: rgba(52, 211, 153, 0.1);
   color: var(--color-primary);
   padding: var(--spacing-xs) var(--spacing-sm);
   border-radius: var(--radius-md);
   font-size: 0.8rem;
   font-weight: 500;
-  border: 1px solid rgba(14, 165, 233, 0.2);
+  border: 1px solid rgba(52, 211, 153, 0.2);
 `;
 
 export const ProjectLinks = styled.div`

@@ -185,13 +185,13 @@ export const TechList = styled.div`
 `;
 
 export const TechTag = styled.span`
-  background: rgba(14, 165, 233, 0.1);
+  background: rgba(52, 211, 153, 0.1);
   color: var(--color-primary);
   padding: var(--spacing-xs) var(--spacing-sm);
   border-radius: var(--radius-md);
   font-size: 0.8rem;
   font-weight: 500;
-  border: 1px solid rgba(14, 165, 233, 0.2);
+  border: 1px solid rgba(52, 211, 153, 0.2);
 `;
 
 export const Achievements = styled.ul`

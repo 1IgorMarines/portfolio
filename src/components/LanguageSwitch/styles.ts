@@ -32,7 +32,7 @@ export const LanguageButton = styled.button<{ $active?: boolean }>`
   &:hover {
     background: ${props => props.$active 
       ? 'linear-gradient(135deg, var(--color-primary), var(--color-secondary))'
-      : 'rgba(14, 165, 233, 0.1)'};
+      : 'rgba(52, 211, 153, 0.1)'};
     color: ${props => props.$active 
       ? 'var(--color-text-primary)'
       : 'var(--color-primary)'};

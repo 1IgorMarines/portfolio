@@ -80,3 +80,15 @@ export const SkillTag = styled.span`
     box-shadow: var(--shadow-md);
   }
 `;
+
+export const IconStrip = styled.div`
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 3rem;
+  max-width: 900px;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+`;

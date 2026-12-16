@@ -142,7 +142,7 @@ export const FormInput = styled.input`
   &:focus {
     outline: none;
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.1);
   }
 
   &::placeholder {
@@ -165,7 +165,7 @@ export const FormTextarea = styled.textarea`
   &:focus {
     outline: none;
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.1);
   }
 
   &::placeholder {

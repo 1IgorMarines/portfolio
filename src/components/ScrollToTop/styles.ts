@@ -30,7 +30,7 @@ export const ScrollToTopButton = styled.button<{ $visible: boolean }>`
 
   &:hover {
     animation: ${pulse} 0.6s ease-in-out;
-    box-shadow: var(--shadow-lg), 0 0 20px rgba(14, 165, 233, 0.4);
+    box-shadow: var(--shadow-lg), 0 0 20px rgba(52, 211, 153, 0.4);
   }
 
   @media (max-width: 768px) {

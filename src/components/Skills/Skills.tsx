@@ -34,6 +34,14 @@ const Skills = () => {
           {t('skills.title')}
         </S.SectionTitle>
         
+        <S.IconStrip>
+          <img
+            src="https://skillicons.dev/icons?i=php,laravel,nodejs,nextjs,react,ts,vue,tailwind,mysql,postgres,redis,docker,nginx,linux,cloudflare,gcp,githubactions&perline=17"
+            alt="PHP, Laravel, Node.js, Next.js, React, TypeScript, Vue, Tailwind, MySQL, PostgreSQL, Redis, Docker, Nginx, Linux, Cloudflare, Google Cloud, GitHub Actions"
+            loading="lazy"
+          />
+        </S.IconStrip>
+
         <S.SkillsGrid>
           {skillsData.map((category, index) => (
             <S.SkillCategory 
