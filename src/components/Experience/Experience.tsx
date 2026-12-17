@@ -6,6 +6,16 @@ const Experience = () => {
 
   const experienceData = [
     {
+      company: t('experience.granks.company'),
+      role: t('experience.granks.title'),
+      period: t('experience.granks.period'),
+      duration: '',
+      location: t('experience.granks.location'),
+      isCurrent: true,
+      description: t('experience.granks.description'),
+      highlights: t('experience.granks.highlights') as string[]
+    },
+    {
       company: t('experience.fraude.company'),
       role: t('experience.fraude.title'),
       period: t('experience.fraude.period'),

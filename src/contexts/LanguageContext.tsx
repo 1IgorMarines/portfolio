@@ -67,6 +67,18 @@ const translations = {
     'experience.months': 'meses',
     'experience.year': 'ano',
     'experience.years': 'anos',
+    'experience.granks.company': 'Granks',
+    'experience.granks.title': 'Fundador e Desenvolvedor Full Stack',
+    'experience.granks.period': '2025 - atual',
+    'experience.granks.location': 'São Paulo, Brasil · Remoto',
+    'experience.granks.description': 'Fundei a Granks, empresa de engenharia digital e software sob medida. Cuido da parte técnica de ponta a ponta: entendimento do negócio, arquitetura, desenvolvimento, deploy e evolução dos sistemas.',
+    'experience.granks.highlights': [
+      'Software sob demanda construído a partir das regras de negócio de cada operação',
+      'Sistemas empresariais e ERPs que centralizam informações e processos',
+      'Landing pages, sites e plataformas institucionais com foco em performance',
+      'MVPs e produtos digitais, da ideia às mãos de usuários reais',
+      'Integrações entre plataformas e automação de processos'
+    ],
     'experience.fraude.company': 'Plataforma de prevenção a fraudes',
     'experience.fraude.title': 'Desenvolvedor Full Stack',
     'experience.fraude.period': 'julho de 2025 - atual',
@@ -131,6 +143,11 @@ const translations = {
     'projects.viewProject': 'Ver Projeto',
     'projects.viewCode': 'Código',
     'projects.data': [
+      {
+        title: "Granks",
+        description: "Minha empresa de engenharia digital: software sob medida, sistemas empresariais, sites, MVPs e automação de processos.",
+        technologies: ["Laravel", "Node.js", "Next.js", "React", "TypeScript"]
+      },
       {
         title: "Igreja na Mão",
         description: "SaaS de gestão para igrejas: membros, dízimos e ofertas via PIX, tesouraria, relatórios e escalas de ministérios.",
@@ -257,6 +274,18 @@ const translations = {
     'experience.months': 'months',
     'experience.year': 'year',
     'experience.years': 'years',
+    'experience.granks.company': 'Granks',
+    'experience.granks.title': 'Founder and Full Stack Developer',
+    'experience.granks.period': '2025 - present',
+    'experience.granks.location': 'São Paulo, Brazil · Remote',
+    'experience.granks.description': 'I founded Granks, a digital engineering and custom software company. I own the technical side end to end: understanding the business, architecture, development, deployment and ongoing evolution.',
+    'experience.granks.highlights': [
+      'Custom software built around each operation\'s business rules',
+      'Business systems and ERPs that centralize information and processes',
+      'Landing pages, websites and institutional platforms focused on performance',
+      'MVPs and digital products, from idea to real users',
+      'Platform integrations and process automation'
+    ],
     'experience.fraude.company': 'Fraud prevention platform',
     'experience.fraude.title': 'Full Stack Developer',
     'experience.fraude.period': 'July 2025 - present',
@@ -321,6 +350,11 @@ const translations = {
     'projects.viewProject': 'View Project',
     'projects.viewCode': 'Code',
     'projects.data': [
+      {
+        title: "Granks",
+        description: "My digital engineering company: custom software, business systems, websites, MVPs and process automation.",
+        technologies: ["Laravel", "Node.js", "Next.js", "React", "TypeScript"]
+      },
       {
         title: "Igreja na Mão",
         description: "Church management SaaS: members, PIX tithes and offerings, treasury, reports and ministry schedules.",

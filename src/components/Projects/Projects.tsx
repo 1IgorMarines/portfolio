@@ -1,5 +1,6 @@
 import { useLanguage } from '../../contexts/LanguageContext';
 import * as S from './styles';
+import granks from '../../assets/images/projects/granks.jpg';
 import igrejanamao from '../../assets/images/projects/igrejanamao.jpg';
 import lattes from '../../assets/images/projects/lattes.jpg';
 import sociocnpj from '../../assets/images/projects/sociocnpj.jpg';
@@ -15,6 +16,7 @@ interface ProjectText {
 
 // Links e imagens na mesma ordem de 'projects.data' no LanguageContext
 const projectLinks = [
+  { liveLink: 'https://www.granks.com.br', codeLink: '', image: granks },
   { liveLink: 'https://igrejanamao.com.br', codeLink: '', image: igrejanamao },
   { liveLink: 'https://lattesidia.com.br', codeLink: '', image: lattes },
   { liveLink: 'https://sociocnpj.com', codeLink: '', image: sociocnpj },
