@@ -1,5 +1,6 @@
 import { useLanguage } from '../../contexts/LanguageContext';
 import * as S from './styles';
+import { IconPalette, IconServer, IconWrench, IconBrain } from '../Extras/icons';
 
 const Skills = () => {
   const { t, language } = useLanguage();
@@ -7,22 +8,22 @@ const Skills = () => {
   const skillsData = [
     {
       category: t('skills.frontend'),
-      icon: "🎨",
+      icon: <IconPalette />,
       skills: t('skills.frontend.list') as string[]
     },
     {
       category: t('skills.backend'),
-      icon: "⚙️",
+      icon: <IconServer />,
       skills: t('skills.backend.list') as string[]
     },
     {
       category: t('skills.tools'),
-      icon: "🛠️",
+      icon: <IconWrench />,
       skills: t('skills.tools.list') as string[]
     },
     {
       category: t('skills.soft'),
-      icon: "🧠",
+      icon: <IconBrain />,
       skills: t('skills.soft.list') as string[]
     }
   ];

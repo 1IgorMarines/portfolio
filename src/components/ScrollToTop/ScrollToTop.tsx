@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import * as S from './styles';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { IconArrowUp } from '../Extras/icons';
 
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -32,7 +33,7 @@ const ScrollToTop = () => {
       onClick={scrollToTop}
       aria-label={t('scroll.top') as string}
     >
-      ⬆️
+      <IconArrowUp />
     </S.ScrollToTopButton>
   );
 };

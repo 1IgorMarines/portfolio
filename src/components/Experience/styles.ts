@@ -208,9 +208,15 @@ export const Achievement = styled.li`
   padding-left: var(--spacing-lg);
 
   &::before {
-    content: '✨';
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 8px rgba(52, 211, 153, 0.6);
+    flex-shrink: 0;
     position: absolute;
-    left: 0;
-    top: 0;
+    left: 4px;
+    top: 0.65em;
   }
 `;

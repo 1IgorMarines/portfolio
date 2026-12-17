@@ -6,6 +6,7 @@ import { useMobile } from '../../hooks/useMediaQuery';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { IconGithub, IconLinkedin, IconMail } from '../Extras/icons';
 import curriculo from '../../assets/downloads/Curriculo.pdf';
+import { IconArrowDown, IconMessage, IconFileDown } from '../Extras/icons';
 
 const Content = () => {
   const isMobile = useMobile();
@@ -75,14 +76,14 @@ const Content = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {t('hero.button.contact')}
+                <IconMessage /> {t('hero.button.contact')}
               </S.PrimaryButton>
               
               <S.SecondaryButton
                 href={curriculo}
                 download="Curriculo_Igor_Marines.pdf"
               >
-                {t('hero.button.cv')}
+                <IconFileDown /> {t('hero.button.cv')}
               </S.SecondaryButton>
             </S.ButtonContainer>
 
@@ -111,7 +112,7 @@ const Content = () => {
 
         <S.ScrollIndicator>
           <S.ScrollText>{t('hero.scroll')}</S.ScrollText>
-          <S.ScrollArrow>↓</S.ScrollArrow>
+          <S.ScrollArrow><IconArrowDown /></S.ScrollArrow>
         </S.ScrollIndicator>
       </S.Container>
     </S.HeroSection>

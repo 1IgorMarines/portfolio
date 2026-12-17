@@ -7,6 +7,7 @@ import sociocnpj from '../../assets/images/projects/sociocnpj.jpg';
 import querfalarcomigo from '../../assets/images/projects/querfalarcomigo.jpg';
 import aldeiazen from '../../assets/images/projects/aldeiazen.jpg';
 import clima360 from '../../assets/images/projects/clima360.jpg';
+import { IconGlobe, IconGithub } from '../Extras/icons';
 
 interface ProjectText {
   title: string;
@@ -62,7 +63,7 @@ const Projects = () => {
 
                 <S.ProjectLinks>
                   <S.ProjectLink href={project.liveLink} target="_blank" rel="noopener noreferrer">
-                    <S.ProjectIcon>🌐</S.ProjectIcon>
+                    <S.ProjectIcon><IconGlobe /></S.ProjectIcon>
                     {t('projects.viewProject')}
                   </S.ProjectLink>
                   {project.codeLink && (
@@ -72,7 +73,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                       className="outline"
                     >
-                      <S.ProjectIcon>💻</S.ProjectIcon>
+                      <S.ProjectIcon><IconGithub /></S.ProjectIcon>
                       {t('projects.viewCode')}
                     </S.ProjectLink>
                   )}

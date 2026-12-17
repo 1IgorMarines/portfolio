@@ -19,15 +19,15 @@ const translations = {
     'nav.contact': 'Contato',
     
     // Hero Section
-    'hero.greeting': '👋 Olá, eu sou',
+    'hero.greeting': 'Olá, eu sou',
     'hero.name': 'Igor Marines',
     'hero.role': 'Desenvolvedor Full Stack',
     'hero.subtitle': 'PHP | Laravel | Node.js | Next.js | React | TypeScript',
     'hero.location': 'São Paulo, São Paulo, Brasil',
     'hero.description': 'Desenvolvedor Full Stack em São Paulo. Cuido do ciclo inteiro das aplicações: frontend, backend, banco de dados, infraestrutura, deploy e estabilidade em produção.',
     'hero.summary': 'Hoje crio e mantenho produtos SaaS com inteligência artificial, pagamentos via PIX e integrações com WhatsApp, usando Laravel, Node.js, Next.js, React e TypeScript, com deploy em VPS, Docker e Google Cloud.',
-    'hero.button.contact': '💬 Vamos Conversar',
-    'hero.button.cv': '📄 Download CV',
+    'hero.button.contact': 'Vamos Conversar',
+    'hero.button.cv': 'Download CV',
     'hero.scroll': 'Role para baixo',
     'hero.available': 'Disponível para novos projetos',
     
@@ -226,15 +226,15 @@ const translations = {
     'nav.contact': 'Contact',
     
     // Hero Section
-    'hero.greeting': '👋 Hi, I am',
+    'hero.greeting': 'Hi, I am',
     'hero.name': 'Igor Marines',
     'hero.role': 'Full Stack Developer',
     'hero.subtitle': 'PHP | Laravel | Node.js | Next.js | React | TypeScript',
     'hero.location': 'São Paulo, São Paulo, Brazil',
     'hero.description': 'Full Stack Developer based in São Paulo. I own the whole application lifecycle: frontend, backend, database, infrastructure, deployment and production stability.',
     'hero.summary': 'Today I build and run SaaS products with artificial intelligence, PIX payments and WhatsApp integrations, using Laravel, Node.js, Next.js, React and TypeScript, deployed on VPS, Docker and Google Cloud.',
-    'hero.button.contact': '💬 Let\'s Talk',
-    'hero.button.cv': '📄 Download CV',
+    'hero.button.contact': 'Let\'s Talk',
+    'hero.button.cv': 'Download CV',
     'hero.scroll': 'Scroll down',
     'hero.available': 'Available for new projects',
     

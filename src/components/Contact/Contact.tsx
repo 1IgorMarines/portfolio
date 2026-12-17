@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import * as S from './styles';
+import { IconMail, IconWhatsapp, IconLinkedin, IconGithub } from '../Extras/icons';
 
 const Contact = () => {
   const { t, language } = useLanguage();
@@ -61,25 +62,25 @@ Enviado através do portfólio`;
 
   const contactInfo = [
     {
-      icon: '📧',
+      icon: <IconMail />,
       label: 'E-mail',
       value: 'igor.marines25@gmail.com',
       href: 'mailto:igor.marines25@gmail.com'
     },
     {
-      icon: '📱',
+      icon: <IconWhatsapp />,
       label: 'WhatsApp',
       value: '+55 (11) 95434-8405',
       href: 'https://wa.me/5511954348405'
     },
     {
-      icon: '💼',
+      icon: <IconLinkedin />,
       label: 'LinkedIn',
       value: 'linkedin.com/in/igormarines',
       href: 'https://linkedin.com/in/igormarines'
     },
     {
-      icon: '🐙',
+      icon: <IconGithub />,
       label: 'GitHub',
       value: 'github.com/1IgorMarines',
       href: 'https://github.com/1IgorMarines'
@@ -172,7 +173,7 @@ Enviado através do portfólio`;
             </S.FormGroup>
             
             <S.SubmitButton type="submit">
-              📱 {t('contact.form.submit')} via WhatsApp
+              <IconWhatsapp /> {t('contact.form.submit')} via WhatsApp
             </S.SubmitButton>
           </S.ContactForm>
         </S.ContactContent>

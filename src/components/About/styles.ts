@@ -94,7 +94,13 @@ export const HighlightItem = styled.li`
   font-size: 1rem;
   
   &::before {
-    content: '✨';
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 8px rgba(52, 211, 153, 0.6);
+    flex-shrink: 0;
     font-size: 1.2rem;
     color: var(--color-primary);
   }

@@ -1,6 +1,6 @@
 import { useLanguage } from '../../contexts/LanguageContext';
 import * as S from './styles';
-import { IconBook, IconCard, IconCode, IconServer, IconSpark } from './icons';
+import { IconArrowRight, IconBook, IconCard, IconCode, IconServer, IconSpark } from './icons';
 
 const GITHUB_USER = '1IgorMarines';
 
@@ -31,7 +31,7 @@ const copy = {
       eyebrow: 'Open source',
       title: 'Atividade no GitHub',
       lead: 'Commits do último ano, incluindo os repositórios privados de clientes e produtos.',
-      link: 'Ver perfil no GitHub →'
+      link: 'Ver perfil no GitHub'
     },
     education: {
       eyebrow: 'Formação',
@@ -67,7 +67,7 @@ const copy = {
       eyebrow: 'Open source',
       title: 'GitHub activity',
       lead: 'Commits from the last year, including private repositories for clients and products.',
-      link: 'See GitHub profile →'
+      link: 'See GitHub profile'
     },
     education: {
       eyebrow: 'Education',
@@ -152,7 +152,7 @@ export const GithubActivity = () => {
           />
         </S.StatsRow>
         <S.Center>
-          <S.CenterLink href={profile} target="_blank" rel="noopener noreferrer">{c.link}</S.CenterLink>
+          <S.CenterLink href={profile} target="_blank" rel="noopener noreferrer">{c.link} <IconArrowRight /></S.CenterLink>
         </S.Center>
       </S.Container>
     </S.Section>
