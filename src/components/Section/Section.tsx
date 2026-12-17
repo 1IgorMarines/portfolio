@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import 'animate.css';
 import * as S from './styles';
-import sukuna from '../../assets/images/igor-github.png';
+import sukuna from '../../assets/images/igor-perfil.jpg';
 import { useMobile } from '../../hooks/useMediaQuery';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { IconGithub, IconLinkedin, IconMail } from '../Extras/icons';

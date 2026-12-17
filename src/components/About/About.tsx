@@ -1,6 +1,6 @@
 import { useLanguage } from '../../contexts/LanguageContext';
 import * as S from './styles';
-import fotoProfissional from '../../assets/images/igor-github.png';
+import fotoProfissional from '../../assets/images/igor-perfil.jpg';
 
 const About = () => {
   const { t, language } = useLanguage();
