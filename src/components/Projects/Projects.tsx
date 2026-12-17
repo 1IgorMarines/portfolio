@@ -1,5 +1,11 @@
 import { useLanguage } from '../../contexts/LanguageContext';
 import * as S from './styles';
+import igrejanamao from '../../assets/images/projects/igrejanamao.jpg';
+import lattes from '../../assets/images/projects/lattes.jpg';
+import sociocnpj from '../../assets/images/projects/sociocnpj.jpg';
+import querfalarcomigo from '../../assets/images/projects/querfalarcomigo.jpg';
+import aldeiazen from '../../assets/images/projects/aldeiazen.jpg';
+import clima360 from '../../assets/images/projects/clima360.jpg';
 
 interface ProjectText {
   title: string;
@@ -7,16 +13,14 @@ interface ProjectText {
   technologies: string[];
 }
 
-const screenshot = (url: string) => `https://image.thum.io/get/width/800/crop/600/${url}`;
-
 // Links e imagens na mesma ordem de 'projects.data' no LanguageContext
 const projectLinks = [
-  { liveLink: 'https://igrejanamao.com.br', codeLink: '' },
-  { liveLink: 'https://lattesidia.com.br', codeLink: '' },
-  { liveLink: 'https://sociocnpj.com', codeLink: '' },
-  { liveLink: 'https://querfalarcomigo.tech', codeLink: '' },
-  { liveLink: 'https://agendaraldeiazen.com.br', codeLink: '' },
-  { liveLink: 'https://clima360.vercel.app', codeLink: 'https://github.com/1IgorMarines/Clima360' }
+  { liveLink: 'https://igrejanamao.com.br', codeLink: '', image: igrejanamao },
+  { liveLink: 'https://lattesidia.com.br', codeLink: '', image: lattes },
+  { liveLink: 'https://sociocnpj.com', codeLink: '', image: sociocnpj },
+  { liveLink: 'https://querfalarcomigo.tech', codeLink: '', image: querfalarcomigo },
+  { liveLink: 'https://agendaraldeiazen.com.br', codeLink: '', image: aldeiazen },
+  { liveLink: 'https://clima360.vercel.app', codeLink: 'https://github.com/1IgorMarines/Clima360', image: clima360 }
 ];
 
 const Projects = () => {
@@ -25,8 +29,7 @@ const Projects = () => {
 
   const projectsData = texts.map((text, index) => ({
     ...text,
-    ...projectLinks[index],
-    image: screenshot(projectLinks[index].liveLink)
+    ...projectLinks[index]
   }));
 
   return (
